@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة json_logging للغة APL
 
 مكتبة json_logging للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json_logging`.
